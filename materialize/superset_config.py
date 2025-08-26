@@ -1,1 +1,1 @@
-SECRET_KEY = "xqlMlTAk7LhByQ7U_hERT7nvhyflSTPIWRoxh9CdgyhPb2VSYP1gozUVYieq8onHKsfVb359zeDX8j7TmmnU8Q"
+SECRET_KEY = "yoursecretkey" #generate using uuid
